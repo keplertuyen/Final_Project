@@ -1,0 +1,54 @@
+{
+  "total_skincare_products": 2420,
+  "total_skincare_reviews": 801416,
+  "skincare_users_with_2plus_reviews": 209105,
+  "frequent_products_min_sup_15": 1893,
+  "generated_rules_count": 113369,
+  "top_5_highest_lift_rules": [
+    {
+      "antecedent_brand": "Iconic London",
+      "antecedent_name": "Prep Set Tan Tanning Mist with Hyaluronic Acid",
+      "consequent_brand": "Iconic London",
+      "consequent_name": "Prep Set Tan Face and Body Brush",
+      "support": 0.00012,
+      "confidence": 0.9286,
+      "lift": 6934.6
+    },
+    {
+      "antecedent_brand": "Iconic London",
+      "antecedent_name": "Prep Set Tan Face and Body Brush",
+      "consequent_brand": "Iconic London",
+      "consequent_name": "Prep Set Tan Tanning Mist with Hyaluronic Acid",
+      "support": 0.00012,
+      "confidence": 0.9286,
+      "lift": 6934.6
+    },
+    {
+      "antecedent_brand": "Dr. Barbara Sturm",
+      "antecedent_name": "Super Anti-Aging Serum",
+      "consequent_brand": "Dr. Barbara Sturm",
+      "consequent_name": "Mini Super Anti-Aging Serum",
+      "support": 0.00018,
+      "confidence": 1.0,
+      "lift": 5502.76
+    },
+    {
+      "antecedent_brand": "Dr. Barbara Sturm",
+      "antecedent_name": "Mini Super Anti-Aging Serum",
+      "consequent_brand": "Dr. Barbara Sturm",
+      "consequent_name": "Super Anti-Aging Serum",
+      "support": 0.00018,
+      "confidence": 1.0,
+      "lift": 5502.76
+    },
+    {
+      "antecedent_brand": "BeautyBio",
+      "antecedent_name": "The Eyelighter Concentrate",
+      "consequent_brand": "BeautyBio",
+      "consequent_name": "ZenBubble Bi-Phase Toner Serum",
+      "support": 4e-05,
+      "confidence": 0.2424,
+      "lift": 3379.47
+    }
+  ]
+}

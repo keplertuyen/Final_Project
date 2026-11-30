@@ -1,0 +1,702 @@
+[
+  {
+    "product_id": "P97989778",
+    "brand_name": "Rare Beauty by Selena Gomez",
+    "product_name": "Soft Pinch Liquid Blush",
+    "category": "Makeup",
+    "loves": 1401068
+  },
+  {
+    "product_id": "P377873",
+    "brand_name": "NARS",
+    "product_name": "Radiant Creamy Concealer",
+    "category": "Makeup",
+    "loves": 1153594
+  },
+  {
+    "product_id": "P420652",
+    "brand_name": "LANEIGE",
+    "product_name": "Lip Sleeping Mask Intense Hydration with Vitamin C",
+    "category": "Skincare",
+    "loves": 1081315
+  },
+  {
+    "product_id": "P281411",
+    "brand_name": "SEPHORA COLLECTION",
+    "product_name": "Cream Lip Stain Liquid Lipstick",
+    "category": "Makeup",
+    "loves": 1029051
+  },
+  {
+    "product_id": "P67988453",
+    "brand_name": "Fenty Beauty by Rihanna",
+    "product_name": "Gloss Bomb Universal Lip Luminizer",
+    "category": "Makeup",
+    "loves": 968317
+  },
+  {
+    "product_id": "P87985432",
+    "brand_name": "Fenty Beauty by Rihanna",
+    "product_name": "Pro Filt\u2019r Soft Matte Longwear Liquid Foundation",
+    "category": "Makeup",
+    "loves": 856497
+  },
+  {
+    "product_id": "P2855",
+    "brand_name": "NARS",
+    "product_name": "Blush",
+    "category": "Makeup",
+    "loves": 840076
+  },
+  {
+    "product_id": "P202633",
+    "brand_name": "Anastasia Beverly Hills",
+    "product_name": "Brow Wiz Ultra-Slim Precision Brow Pencil",
+    "category": "Makeup",
+    "loves": 834189
+  },
+  {
+    "product_id": "P109908",
+    "brand_name": "Laura Mercier",
+    "product_name": "Translucent Loose Setting Powder",
+    "category": "Makeup",
+    "loves": 813497
+  },
+  {
+    "product_id": "P427417",
+    "brand_name": "The Ordinary",
+    "product_name": "Niacinamide 10% + Zinc 1% Oil Control Serum",
+    "category": "Skincare",
+    "loves": 763168
+  },
+  {
+    "product_id": "P236816",
+    "brand_name": "Dior",
+    "product_name": "Dior Addict Lip Glow",
+    "category": "Makeup",
+    "loves": 757716
+  },
+  {
+    "product_id": "P427419",
+    "brand_name": "The Ordinary",
+    "product_name": "Hyaluronic Acid 2% + B5 Hydrating Serum",
+    "category": "Skincare",
+    "loves": 720504
+  },
+  {
+    "product_id": "P453814",
+    "brand_name": "Dior",
+    "product_name": "Lip Glow Oil",
+    "category": "Makeup",
+    "loves": 684860
+  },
+  {
+    "product_id": "P263504",
+    "brand_name": "Urban Decay",
+    "product_name": "All Nighter Long-Lasting Makeup Setting Spray",
+    "category": "Makeup",
+    "loves": 652806
+  },
+  {
+    "product_id": "P378284",
+    "brand_name": "Est\u00e9e Lauder",
+    "product_name": "Double Wear Stay-in-Place Foundation",
+    "category": "Makeup",
+    "loves": 639063
+  },
+  {
+    "product_id": "P393401",
+    "brand_name": "Armani Beauty",
+    "product_name": "Luminous Silk Perfect Glow Flawless Oil-Free Foundation",
+    "category": "Makeup",
+    "loves": 622995
+  },
+  {
+    "product_id": "P384060",
+    "brand_name": "Anastasia Beverly Hills",
+    "product_name": "DIPBROW Waterproof, Smudge Proof Brow Pomade",
+    "category": "Makeup",
+    "loves": 617437
+  },
+  {
+    "product_id": "P404832",
+    "brand_name": "Anastasia Beverly Hills",
+    "product_name": "Eye Shadow Singles",
+    "category": "Makeup",
+    "loves": 605038
+  },
+  {
+    "product_id": "P409523",
+    "brand_name": "Urban Decay",
+    "product_name": "Vice Hydrating Lipstick",
+    "category": "Makeup",
+    "loves": 593515
+  },
+  {
+    "product_id": "P404831",
+    "brand_name": "Anastasia Beverly Hills",
+    "product_name": "Liquid Lipstick",
+    "category": "Makeup",
+    "loves": 583724
+  },
+  {
+    "product_id": "P245205",
+    "brand_name": "KVD Beauty",
+    "product_name": "Tattoo Liner Vegan Waterproof Liquid Eyeliner",
+    "category": "Makeup",
+    "loves": 566585
+  },
+  {
+    "product_id": "P133707",
+    "brand_name": "Urban Decay",
+    "product_name": "24/7 Glide-On Waterproof Eyeliner Pencil",
+    "category": "Makeup",
+    "loves": 543118
+  },
+  {
+    "product_id": "P427406",
+    "brand_name": "The Ordinary",
+    "product_name": "Glycolic Acid 7% Exfoliating Toning Solution",
+    "category": "Skincare",
+    "loves": 542743
+  },
+  {
+    "product_id": "P442563",
+    "brand_name": "The Ordinary",
+    "product_name": "AHA 30% + BHA 2% Exfoliating Peeling Solution",
+    "category": "Skincare",
+    "loves": 533877
+  },
+  {
+    "product_id": "P381000",
+    "brand_name": "Too Faced",
+    "product_name": "Better Than Sex Volumizing & Lengthening Mascara",
+    "category": "Makeup",
+    "loves": 532085
+  },
+  {
+    "product_id": "P428224",
+    "brand_name": "Olaplex",
+    "product_name": "No. 3 Hair Repair Perfector",
+    "category": "Hair",
+    "loves": 527201
+  },
+  {
+    "product_id": "P456151",
+    "brand_name": "Kosas",
+    "product_name": "Revealer Super Creamy + Brightening Concealer and Daytime Eye Cream",
+    "category": "Makeup",
+    "loves": 513855
+  },
+  {
+    "product_id": "P432298",
+    "brand_name": "Too Faced",
+    "product_name": "Born This Way Super Coverage Multi-Use Longwear Concealer",
+    "category": "Makeup",
+    "loves": 501464
+  },
+  {
+    "product_id": "P434104",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Hollywood Flawless Filter",
+    "category": "Makeup",
+    "loves": 496092
+  },
+  {
+    "product_id": "P39787544",
+    "brand_name": "Fenty Beauty by Rihanna",
+    "product_name": "Stunna Lip Paint Longwear Fluid Lip Color",
+    "category": "Makeup",
+    "loves": 486935
+  },
+  {
+    "product_id": "P433526",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Airbrush Flawless Finish Setting Powder",
+    "category": "Makeup",
+    "loves": 484780
+  },
+  {
+    "product_id": "P186805",
+    "brand_name": "Dior",
+    "product_name": "Dior Addict Lip Maximizer Plumping Gloss",
+    "category": "Makeup",
+    "loves": 482461
+  },
+  {
+    "product_id": "P38855877",
+    "brand_name": "Rare Beauty by Selena Gomez",
+    "product_name": "Positive Light Liquid Luminizer Highlight",
+    "category": "Makeup",
+    "loves": 481509
+  },
+  {
+    "product_id": "P18975403",
+    "brand_name": "Fenty Beauty by Rihanna",
+    "product_name": "Match Stix Matte Contour Skinstick",
+    "category": "Makeup",
+    "loves": 480967
+  },
+  {
+    "product_id": "P64879845",
+    "brand_name": "Fenty Beauty by Rihanna",
+    "product_name": "Killawatt Freestyle Highlighter",
+    "category": "Makeup",
+    "loves": 472069
+  },
+  {
+    "product_id": "P443563",
+    "brand_name": "LANEIGE",
+    "product_name": "Lip Glowy Balm",
+    "category": "Skincare",
+    "loves": 471406
+  },
+  {
+    "product_id": "P406080",
+    "brand_name": "Sol de Janeiro",
+    "product_name": "Brazilian Bum Bum Body Cream",
+    "category": "Bath & Body",
+    "loves": 470934
+  },
+  {
+    "product_id": "P397517",
+    "brand_name": "Too Faced",
+    "product_name": "Born This Way Natural Finish Longwear Liquid Foundation",
+    "category": "Makeup",
+    "loves": 465412
+  },
+  {
+    "product_id": "P174213",
+    "brand_name": "Buxom",
+    "product_name": "Full-On Plumping Lip Polish Gloss",
+    "category": "Makeup",
+    "loves": 464024
+  },
+  {
+    "product_id": "P63087293",
+    "brand_name": "stila",
+    "product_name": "Glitter & Glow Liquid Eye Shadow",
+    "category": "Makeup",
+    "loves": 462133
+  },
+  {
+    "product_id": "P409118",
+    "brand_name": "Anastasia Beverly Hills",
+    "product_name": "Modern Renaissance Eye Shadow Palette",
+    "category": "Makeup",
+    "loves": 460449
+  },
+  {
+    "product_id": "P444154",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Beauty Highlighter Wand",
+    "category": "Makeup",
+    "loves": 450495
+  },
+  {
+    "product_id": "P422077",
+    "brand_name": "NARS",
+    "product_name": "Mini Radiant Creamy Concealer",
+    "category": "Mini Size",
+    "loves": 444366
+  },
+  {
+    "product_id": "P228913",
+    "brand_name": "beautyblender",
+    "product_name": "ORIGINAL BEAUTYBLENDER Makeup Sponge",
+    "category": "Makeup",
+    "loves": 438045
+  },
+  {
+    "product_id": "P430932",
+    "brand_name": "SEPHORA COLLECTION",
+    "product_name": "Sephora Colorful Eyeshadow",
+    "category": "Makeup",
+    "loves": 437510
+  },
+  {
+    "product_id": "P433516",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Lip Cheat Lip Liner",
+    "category": "Makeup",
+    "loves": 436721
+  },
+  {
+    "product_id": "P309813",
+    "brand_name": "Urban Decay",
+    "product_name": "24/7 Eyeshadow",
+    "category": "Makeup",
+    "loves": 426543
+  },
+  {
+    "product_id": "P424915",
+    "brand_name": "SEPHORA COLLECTION",
+    "product_name": "#LIPSTORIES Lipstick",
+    "category": "Makeup",
+    "loves": 424829
+  },
+  {
+    "product_id": "P78834",
+    "brand_name": "NARS",
+    "product_name": "Velvet Matte Lipstick Pencil",
+    "category": "Makeup",
+    "loves": 422598
+  },
+  {
+    "product_id": "P384099",
+    "brand_name": "Urban Decay",
+    "product_name": "Naked3 Eyeshadow Palette",
+    "category": "Makeup",
+    "loves": 420808
+  },
+  {
+    "product_id": "P416200",
+    "brand_name": "NARS",
+    "product_name": "Soft Matte Complete Concealer",
+    "category": "Makeup",
+    "loves": 412271
+  },
+  {
+    "product_id": "P427421",
+    "brand_name": "Drunk Elephant",
+    "product_name": "Protini Polypeptide Firming Refillable Moisturizer",
+    "category": "Skincare",
+    "loves": 411372
+  },
+  {
+    "product_id": "P293605",
+    "brand_name": "Laura Mercier",
+    "product_name": "Caviar Stick Eye Shadow",
+    "category": "Makeup",
+    "loves": 410184
+  },
+  {
+    "product_id": "P411387",
+    "brand_name": "Youth To The People",
+    "product_name": "Superfood Antioxidant Cleanser",
+    "category": "Skincare",
+    "loves": 404142
+  },
+  {
+    "product_id": "P417238",
+    "brand_name": "Farmacy",
+    "product_name": "Green Clean Makeup Removing Cleansing Balm",
+    "category": "Skincare",
+    "loves": 403801
+  },
+  {
+    "product_id": "P455418",
+    "brand_name": "ILIA",
+    "product_name": "Super Serum Skin Tint SPF 40 Foundation",
+    "category": "Makeup",
+    "loves": 398628
+  },
+  {
+    "product_id": "P253818",
+    "brand_name": "stila",
+    "product_name": "Stay All Day Waterproof Liquid Eye Liner",
+    "category": "Makeup",
+    "loves": 398429
+  },
+  {
+    "product_id": "P466123",
+    "brand_name": "Glow Recipe",
+    "product_name": "Watermelon Glow Niacinamide Dew Drops",
+    "category": "Skincare",
+    "loves": 389213
+  },
+  {
+    "product_id": "P458268",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Mini Pillow Talk Lipstick & Liner Set",
+    "category": "Makeup",
+    "loves": 388911
+  },
+  {
+    "product_id": "P441101",
+    "brand_name": "Tatcha",
+    "product_name": "The Dewy Skin Cream Plumping & Hydrating Moisturizer",
+    "category": "Skincare",
+    "loves": 388775
+  },
+  {
+    "product_id": "P448854",
+    "brand_name": "Tower 28 Beauty",
+    "product_name": "ShineOn Lip Jelly Non-Sticky Gloss",
+    "category": "Makeup",
+    "loves": 383024
+  },
+  {
+    "product_id": "P290636",
+    "brand_name": "Benefit Cosmetics",
+    "product_name": "Hoola Bronzer",
+    "category": "Makeup",
+    "loves": 380654
+  },
+  {
+    "product_id": "P278610",
+    "brand_name": "tarte",
+    "product_name": "Amazonian Clay 12-Hour Blush",
+    "category": "Makeup",
+    "loves": 375001
+  },
+  {
+    "product_id": "P418218",
+    "brand_name": "Tatcha",
+    "product_name": "The Water Cream Oil-Free Pore Minimizing Moisturizer",
+    "category": "Skincare",
+    "loves": 373877
+  },
+  {
+    "product_id": "P377710",
+    "brand_name": "Yves Saint Laurent",
+    "product_name": "Rouge Volupt\u00e9 Shine Lipstick Balm",
+    "category": "Makeup",
+    "loves": 373458
+  },
+  {
+    "product_id": "P479343",
+    "brand_name": "Rare Beauty by Selena Gomez",
+    "product_name": "Warm Wishes Effortless Bronzer Sticks",
+    "category": "Makeup",
+    "loves": 361417
+  },
+  {
+    "product_id": "P403812",
+    "brand_name": "tarte",
+    "product_name": "Tartelette In Bloom Clay Eyeshadow Palette",
+    "category": "Makeup",
+    "loves": 359779
+  },
+  {
+    "product_id": "P455936",
+    "brand_name": "Summer Fridays",
+    "product_name": "Lip Butter Balm",
+    "category": "Skincare",
+    "loves": 359649
+  },
+  {
+    "product_id": "P434002",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Hollywood Contour Wand",
+    "category": "Makeup",
+    "loves": 359114
+  },
+  {
+    "product_id": "P433530",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Matte Revolution Lipstick",
+    "category": "Makeup",
+    "loves": 340123
+  },
+  {
+    "product_id": "P427420",
+    "brand_name": "The Ordinary",
+    "product_name": "Multi-Peptide + HA Serum",
+    "category": "Skincare",
+    "loves": 338410
+  },
+  {
+    "product_id": "P436148",
+    "brand_name": "Kaja",
+    "product_name": "Eye Bento Bouncy Eyeshadow Trio",
+    "category": "Makeup",
+    "loves": 334894
+  },
+  {
+    "product_id": "P387906",
+    "brand_name": "NARS",
+    "product_name": "Audacious Lipstick",
+    "category": "Makeup",
+    "loves": 330693
+  },
+  {
+    "product_id": "P407636",
+    "brand_name": "Too Faced",
+    "product_name": "Melted Matte Liquid Lipstick",
+    "category": "Makeup",
+    "loves": 329418
+  },
+  {
+    "product_id": "P432500",
+    "brand_name": "Dior",
+    "product_name": "BACKSTAGE Face & Body Foundation",
+    "category": "Makeup",
+    "loves": 329288
+  },
+  {
+    "product_id": "P58930227",
+    "brand_name": "Anastasia Beverly Hills",
+    "product_name": "Soft Glam Eyeshadow Palette",
+    "category": "Makeup",
+    "loves": 329192
+  },
+  {
+    "product_id": "P432668",
+    "brand_name": "Drunk Elephant",
+    "product_name": "D-Bronzi Anti-Pollution Bronzing Drops with Peptides",
+    "category": "Skincare",
+    "loves": 328059
+  },
+  {
+    "product_id": "P311138",
+    "brand_name": "KVD Beauty",
+    "product_name": "Lock-It Full-Coverage Long-Wear Matte Liquid Foundation",
+    "category": "Makeup",
+    "loves": 326766
+  },
+  {
+    "product_id": "P433402",
+    "brand_name": "HUDA BEAUTY",
+    "product_name": "Easy Bake Loose Baking & Setting Powder",
+    "category": "Makeup",
+    "loves": 326279
+  },
+  {
+    "product_id": "P409317",
+    "brand_name": "Smashbox",
+    "product_name": "Always On Longwear Matte Liquid Lipstick",
+    "category": "Makeup",
+    "loves": 325180
+  },
+  {
+    "product_id": "P441813",
+    "brand_name": "MILK MAKEUP",
+    "product_name": "Hydro Grip Hydrating Makeup Primer",
+    "category": "Makeup",
+    "loves": 325001
+  },
+  {
+    "product_id": "P264900",
+    "brand_name": "Benefit Cosmetics",
+    "product_name": "The POREfessional Pore Minimizing Primer",
+    "category": "Makeup",
+    "loves": 323589
+  },
+  {
+    "product_id": "P421275",
+    "brand_name": "Peace Out",
+    "product_name": "Salicylic Acid Acne Healing Dots",
+    "category": "Skincare",
+    "loves": 316297
+  },
+  {
+    "product_id": "P422083",
+    "brand_name": "Laura Mercier",
+    "product_name": "Mini Translucent Loose Setting Powder",
+    "category": "Mini Size",
+    "loves": 315024
+  },
+  {
+    "product_id": "P467607",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Mini Hollywood Flawless Filter",
+    "category": "Mini Size",
+    "loves": 313943
+  },
+  {
+    "product_id": "P289307",
+    "brand_name": "Benefit Cosmetics",
+    "product_name": "They're Real! Lengthening Mascara",
+    "category": "Makeup",
+    "loves": 308584
+  },
+  {
+    "product_id": "P427301",
+    "brand_name": "NARS",
+    "product_name": "Natural Radiant Longwear Foundation",
+    "category": "Makeup",
+    "loves": 308305
+  },
+  {
+    "product_id": "P470025",
+    "brand_name": "Fenty Beauty by Rihanna",
+    "product_name": "Eaze Drop Blurring Skin Tint",
+    "category": "Makeup",
+    "loves": 306238
+  },
+  {
+    "product_id": "P284716",
+    "brand_name": "Urban Decay",
+    "product_name": "Eyeshadow Primer Potion",
+    "category": "Makeup",
+    "loves": 305092
+  },
+  {
+    "product_id": "P448869",
+    "brand_name": "Charlotte Tilbury",
+    "product_name": "Airbrush Flawless Longwear Foundation",
+    "category": "Makeup",
+    "loves": 304583
+  },
+  {
+    "product_id": "P430969",
+    "brand_name": "MAKE UP FOR EVER",
+    "product_name": "Artist Color Pencil Brow, Eye & Lip Liner",
+    "category": "Makeup",
+    "loves": 303646
+  },
+  {
+    "product_id": "P454380",
+    "brand_name": "Supergoop!",
+    "product_name": "Unseen Sunscreen SPF 40 PA+++",
+    "category": "Skincare",
+    "loves": 302951
+  },
+  {
+    "product_id": "P447376",
+    "brand_name": "Olaplex",
+    "product_name": "No. 7 Bonding Hair Oil",
+    "category": "Hair",
+    "loves": 302328
+  },
+  {
+    "product_id": "P400259",
+    "brand_name": "Drunk Elephant",
+    "product_name": "C-Firma Fresh Vitamin-C Day Serum",
+    "category": "Skincare",
+    "loves": 300467
+  },
+  {
+    "product_id": "P248407",
+    "brand_name": "First Aid Beauty",
+    "product_name": "Ultra Repair Cream Intense Hydration",
+    "category": "Skincare",
+    "loves": 300432
+  },
+  {
+    "product_id": "P230234",
+    "brand_name": "SEPHORA COLLECTION",
+    "product_name": "Retractable Waterproof Eyeliner",
+    "category": "Makeup",
+    "loves": 297148
+  },
+  {
+    "product_id": "P427413",
+    "brand_name": "The Ordinary",
+    "product_name": "Lactic Acid 10% + HA 2% Exfoliating Serum",
+    "category": "Skincare",
+    "loves": 295071
+  },
+  {
+    "product_id": "P410532",
+    "brand_name": "Hourglass",
+    "product_name": "Vanish Seamless Finish Foundation Stick",
+    "category": "Makeup",
+    "loves": 292871
+  },
+  {
+    "product_id": "P409239",
+    "brand_name": "Benefit Cosmetics",
+    "product_name": "Gimme Brow+ Tinted Volumizing Eyebrow Gel",
+    "category": "Makeup",
+    "loves": 292562
+  },
+  {
+    "product_id": "P392246",
+    "brand_name": "Drunk Elephant",
+    "product_name": "T.L.C. Framboos Glycolic Resurfacing Night Serum",
+    "category": "Skincare",
+    "loves": 290028
+  }
+]

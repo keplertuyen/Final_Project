@@ -1,0 +1,30 @@
+# Syntheprise Framework Quality Gate Configuration — BeautyAI
+version: "6.0.1"
+project_name: "BeautyAI"
+project_type: "brownfield"
+
+quality_gates:
+  doc_quote_check:
+    enabled: true
+    rule: "no_single_quotes_in_markdown"
+    target_files:
+      - "AGENTS.md"
+      - "requirements.md"
+      - "core-principles.md"
+      - "docs/*.md"
+
+  data_pipeline_check:
+    enabled: true
+    required_files:
+      - "data/cleaned/products_cleaned.csv"
+      - "data/cleaned/reviews_cleaned.csv"
+
+  model_artifact_check:
+    enabled: true
+    required_models:
+      - "models/saved/collaborative.pkl"
+      - "models/saved/content_based.pkl"
+
+  traceability_check:
+    enabled: true
+    file: "docs/traceability.md"

@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+scipy
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+matplotlib
+seaborn

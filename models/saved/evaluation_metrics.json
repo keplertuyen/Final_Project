@@ -1,0 +1,131 @@
+{
+  "project": "BeautyAI — Sephora Skincare Recommendation",
+  "phase": "Phase 3: Model Evaluation",
+  "evaluation_time_seconds": 19.0,
+  "dataset_info": {
+    "n_products": 8494,
+    "n_reviews": 801416,
+    "n_users": 210445,
+    "n_rated_products": 2330
+  },
+  "collaborative_filtering": {
+    "model": "Collaborative Filtering (Truncated SVD)",
+    "n_components": 50,
+    "train_size": 400000,
+    "test_size": 100000,
+    "n_users": 177035,
+    "n_items": 2287,
+    "sparsity": 0.999016,
+    "rmse": 3.4152,
+    "mae": 3.2295,
+    "n_evaluated": 20000,
+    "precision_at_k": {
+      "P@5": 0.0568,
+      "P@10": 0.0334
+    },
+    "recall_at_k": {
+      "R@5": 0.2281,
+      "R@10": 0.2598
+    },
+    "svd_explained_variance": 0.257,
+    "rating_threshold_for_pk_rk": 4.0
+  },
+  "content_based": {
+    "model": "Content-Based Filtering (TF-IDF + Cosine Similarity)",
+    "n_products": 8494,
+    "vocab_size": 5000,
+    "features_used": [
+      "brand_name",
+      "primary_category",
+      "secondary_category",
+      "highlights",
+      "ingredients"
+    ],
+    "tfidf_shape": [
+      8494,
+      5000
+    ],
+    "precision_at_k_category": {
+      "P@5": 0.41,
+      "P@10": 0.3715
+    },
+    "intra_list_diversity": {
+      "DIV@5": 0.264,
+      "DIV@10": 0.161
+    },
+    "catalog_coverage_top10": 0.4026,
+    "note": "Precision tính theo category relevance (tertiary_category hoặc secondary_category)"
+  },
+  "apriori": {
+    "model": "Apriori Association Rules",
+    "total_rules": 15258,
+    "columns": [
+      "antecedent",
+      "consequent",
+      "support",
+      "confidence",
+      "lift",
+      "pair_count",
+      "antecedent_name",
+      "consequent_name"
+    ],
+    "avg_support": 0.000319,
+    "max_support": 0.0294,
+    "min_support": 0.0001,
+    "avg_confidence": 0.145913,
+    "max_confidence": 1.0,
+    "min_confidence": 0.05,
+    "avg_lift": 66.71203,
+    "max_lift": 2680.83,
+    "min_lift": 1.26,
+    "lift_distribution": {
+      "<1 (negative)": 0,
+      "1-2 (weak)": 96,
+      "2-5 (moderate)": 464,
+      "5-10 (strong)": 654,
+      ">10 (very strong)": 14044
+    },
+    "top5_rules_by_lift": [
+      {
+        "antecedent": "P504016",
+        "consequent": "P504031",
+        "support": 0.0004,
+        "confidence": 1.0,
+        "lift": 2680.83
+      },
+      {
+        "antecedent": "P455622",
+        "consequent": "P474940",
+        "support": 0.0004,
+        "confidence": 1.0,
+        "lift": 2297.86
+      },
+      {
+        "antecedent": "P385320",
+        "consequent": "P402992",
+        "support": 0.0005,
+        "confidence": 1.0,
+        "lift": 1991.48
+      },
+      {
+        "antecedent": "P469832",
+        "consequent": "P469833",
+        "support": 0.0001,
+        "confidence": 0.4259,
+        "lift": 1746.34
+      },
+      {
+        "antecedent": "P471040",
+        "consequent": "P471042",
+        "support": 0.0002,
+        "confidence": 0.6533,
+        "lift": 1666.04
+      }
+    ]
+  },
+  "charts_generated": [
+    "model_evaluation_overview.png",
+    "cf_recall_at_k.png",
+    "svd_explained_variance.png"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "shape": [
+    8494,
+    16
+  ],
+  "correlation_matrix": {
+    "price_usd": {
+      "price_usd": 1.0,
+      "value_price_usd": 0.092,
+      "sale_price_usd": -0.085,
+      "rating": 0.125,
+      "reviews": -0.042,
+      "loves_count": -0.161
+    },
+    "value_price_usd": {
+      "price_usd": 0.092,
+      "value_price_usd": 1.0,
+      "sale_price_usd": 0.062,
+      "rating": -0.045,
+      "reviews": -0.223,
+      "loves_count": -0.103
+    },
+    "sale_price_usd": {
+      "price_usd": -0.085,
+      "value_price_usd": 0.062,
+      "sale_price_usd": 1.0,
+      "rating": -0.097,
+      "reviews": -0.074,
+      "loves_count": 0.01
+    },
+    "rating": {
+      "price_usd": 0.125,
+      "value_price_usd": -0.045,
+      "sale_price_usd": -0.097,
+      "rating": 1.0,
+      "reviews": 0.198,
+      "loves_count": 0.04
+    },
+    "reviews": {
+      "price_usd": -0.042,
+      "value_price_usd": -0.223,
+      "sale_price_usd": -0.074,
+      "rating": 0.198,
+      "reviews": 1.0,
+      "loves_count": 0.722
+    },
+    "loves_count": {
+      "price_usd": -0.161,
+      "value_price_usd": -0.103,
+      "sale_price_usd": 0.01,
+      "rating": 0.04,
+      "reviews": 0.722,
+      "loves_count": 1.0
+    }
+  },
+  "category_summary": {
+    "products": {
+      "Gifts": 4,
+      "Men": 60,
+      "Skincare": 2420,
+      "Tools & Brushes": 52,
+      "Bath & Body": 405,
+      "Makeup": 2369,
+      "Hair": 1464,
+      "Fragrance": 1432,
+      "Mini Size": 288
+    },
+    "mean_price": {
+      "Gifts": 50.0,
+      "Men": 33.2,
+      "Skincare": 60.512,
+      "Tools & Brushes": 31.922,
+      "Bath & Body": 42.233,
+      "Makeup": 32.758,
+      "Hair": 42.787,
+      "Fragrance": 87.263,
+      "Mini Size": 21.398
+    },
+    "mean_rating": {
+      "Gifts": 4.563,
+      "Men": 4.43,
+      "Skincare": 4.108,
+      "Tools & Brushes": 4.107,
+      "Bath & Body": 4.091,
+      "Makeup": 4.075,
+      "Hair": 4.063,
+      "Fragrance": 3.956,
+      "Mini Size": 3.811
+    },
+    "mean_reviews": {
+      "Gifts": 17.0,
+      "Men": 71.5,
+      "Skincare": 450.646,
+      "Tools & Brushes": 211.615,
+      "Bath & Body": 194.079,
+      "Makeup": 670.195,
+      "Hair": 245.578,
+      "Fragrance": 248.942,
+      "Mini Size": 684.094
+    },
+    "mean_loves": {
+      "Gifts": 0.0,
+      "Men": 4855.867,
+      "Skincare": 27111.169,
+      "Tools & Brushes": 14988.885,
+      "Bath & Body": 16453.689,
+      "Makeup": 54235.494,
+      "Hair": 13710.245,
+      "Fragrance": 12757.707,
+      "Mini Size": 26676.969
+    }
+  },
+  "anova": {
+    "rating_by_category": {
+      "statistic": 7.5896,
+      "p_value": 0.0
+    },
+    "price_by_category": {
+      "statistic": 165.7852,
+      "p_value": 0.0
+    }
+  },
+  "binary_feature_comparisons": [
+    {
+      "feature": "new",
+      "mean_rating_true": 3.515,
+      "mean_rating_false": 4.099,
+      "mean_price_true": 57.216,
+      "mean_price_false": 51.226
+    },
+    {
+      "feature": "limited_edition",
+      "mean_rating_true": 3.482,
+      "mean_rating_false": 4.101,
+      "mean_price_true": 60.701,
+      "mean_price_false": 50.972
+    },
+    {
+      "feature": "online_only",
+      "mean_rating_true": 3.861,
+      "mean_rating_false": 4.112,
+      "mean_price_true": 60.957,
+      "mean_price_false": 49.046
+    },
+    {
+      "feature": "out_of_stock",
+      "mean_rating_true": 3.851,
+      "mean_rating_false": 4.074,
+      "mean_price_true": 47.432,
+      "mean_price_false": 51.992
+    },
+    {
+      "feature": "sephora_exclusive",
+      "mean_rating_true": 4.098,
+      "mean_rating_false": 4.041,
+      "mean_price_true": 39.543,
+      "mean_price_false": 56.351
+    }
+  ]
+}

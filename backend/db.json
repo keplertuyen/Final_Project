@@ -1,0 +1,606 @@
+{
+  "users": {
+    "f8195477-97c2-432a-877b-a7ad48eb4ebd": {
+      "user_id": "f8195477-97c2-432a-877b-a7ad48eb4ebd",
+      "email": "kimyunsalt@gmail.com",
+      "name": "Huynh Dang Truc Uyen",
+      "gender": "female",
+      "skin_type": "oily",
+      "avatar_url": "",
+      "password_hash": "$2b$12$bWA6pd.7h8RMLhvZNV7hT.2FG8wG0hYQdiNXZgnwHu6qa3HmTQEHe",
+      "created_at": "2026-05-27T15:53:18.742964",
+      "role": "user"
+    },
+    "20bb756e-497b-474d-8c6c-908cac6671ea": {
+      "user_id": "20bb756e-497b-474d-8c6c-908cac6671ea",
+      "email": "test_cart_user@example.com",
+      "name": "Test User",
+      "gender": "female",
+      "skin_type": "oily",
+      "avatar_url": "",
+      "password_hash": "$2b$12$FFo2PqDo4ISSC5DnqQt3bu5T5E0zP5zM/Mp53xI2pRlU/WZfEtPq6",
+      "created_at": "2026-05-27T16:26:40.412861",
+      "role": "user"
+    },
+    "490575db-e7a8-4237-a1c2-669e41d5c34b": {
+      "user_id": "490575db-e7a8-4237-a1c2-669e41d5c34b",
+      "email": "test_1789725105@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$TlcCmsHxkFQi.aPL9DR.V.sD6yk5pvqKmZoLEETBO/dnUSyaThid.",
+      "created_at": "2026-09-18T16:51:45.895313",
+      "role": "user"
+    },
+    "4684ee49-57da-4d3d-a92d-7d1909a4c91c": {
+      "user_id": "4684ee49-57da-4d3d-a92d-7d1909a4c91c",
+      "email": "test_1789725401@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$0nu30m955LnETtI1g0VhE.mmPZ7e0uFc1Rr7Ou87GeqUSenUR/Acq",
+      "created_at": "2026-09-18T16:56:41.524501",
+      "role": "user"
+    },
+    "5e6e4f33-490d-4baf-a5f6-ba3d32f2d08a": {
+      "user_id": "5e6e4f33-490d-4baf-a5f6-ba3d32f2d08a",
+      "email": "test_1789725464@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$BEj2b15A1fJP.dd/LGrLl.IKaPCMGTAOhGmh3UORcuH3LoH8EeVfy",
+      "created_at": "2026-09-18T16:57:45.406750",
+      "role": "user"
+    },
+    "fcc50e49-00eb-43fb-80e2-c2714f3b4189": {
+      "user_id": "fcc50e49-00eb-43fb-80e2-c2714f3b4189",
+      "email": "test_1789727743@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$G7043u/yfmkhuF2BAoieWeD3/kHoaIpVUuPThgks/Px7oMoomWkFK",
+      "created_at": "2026-09-18T17:35:44.008700",
+      "role": "user"
+    },
+    "2c96e3e2-138c-4645-961a-57897e39017c": {
+      "user_id": "2c96e3e2-138c-4645-961a-57897e39017c",
+      "email": "test_1789728806@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$QbZ80175WMqhaY2aNlxSH.1KhIXOshy4n87E7Mo95l251w6tOmzz2",
+      "created_at": "2026-09-18T17:53:27.354639",
+      "role": "user"
+    },
+    "7a740ab7-7b26-43b7-aabb-28349e492f15": {
+      "user_id": "7a740ab7-7b26-43b7-aabb-28349e492f15",
+      "email": "test_1790575757@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$w25tAd7QW4qY2S7aEte2u.aoLSWg.c66JHC9FU.96C0xp.T9OKJ6G",
+      "created_at": "2026-09-28T13:09:18.193020",
+      "role": "user"
+    },
+    "f37a7dbd-d473-4277-b36d-d08dafac2309": {
+      "user_id": "f37a7dbd-d473-4277-b36d-d08dafac2309",
+      "email": "test_1790579538@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$v/6WWwLHH6by6TtcJiXeq.lL7PVk.4cNXktRKZO2BOWd.Y7tN8Tt6",
+      "created_at": "2026-09-28T14:12:18.545296",
+      "role": "user"
+    },
+    "39ad76af-ef9e-41f7-8299-432e704de135": {
+      "user_id": "39ad76af-ef9e-41f7-8299-432e704de135",
+      "email": "test_1790579676@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$kqZFka7y1ezuGJxU6wxyauijnDyUCtmowDx0W81jUGJ3xqqAMCBeO",
+      "created_at": "2026-09-28T14:14:36.950701",
+      "role": "user"
+    },
+    "9f07059a-1f10-407e-a3d8-bce87a070e30": {
+      "user_id": "9f07059a-1f10-407e-a3d8-bce87a070e30",
+      "email": "test_1790579835@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$cdSDta09lVQYX9k1Mv.UJ.r9LqUyBoMRwX.iZAlkjgk5.XOzoRcD2",
+      "created_at": "2026-09-28T14:17:16.448699",
+      "role": "user"
+    },
+    "c16f0cb6-63ed-48b2-85fb-ecce00e5f361": {
+      "user_id": "c16f0cb6-63ed-48b2-85fb-ecce00e5f361",
+      "email": "test_1790579864@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$ejM5WW.fIEvKByjU.0ygI.zhwZtUFZcKsT./CM1GNt02PVwlyJOi2",
+      "created_at": "2026-09-28T14:17:45.233802",
+      "role": "user"
+    },
+    "e6437860-9a3e-4ed0-b529-3eba9681f609": {
+      "user_id": "e6437860-9a3e-4ed0-b529-3eba9681f609",
+      "email": "test_1790580561@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$yyaS32cuApfRlUZlB/R.2.p3mC4Rgd5vptHKOWJXaF7y6b2zq.Avy",
+      "created_at": "2026-09-28T14:29:22.164529",
+      "role": "user"
+    },
+    "cacdef9d-c5fe-442d-9b76-379ac249ee59": {
+      "user_id": "cacdef9d-c5fe-442d-9b76-379ac249ee59",
+      "email": "test_1792393660@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$Y4JPuwi3Z2GiLN0nizD5J.wYB63vwYDwnbO5akoELffmZcpxAh3c6",
+      "created_at": "2026-10-19T14:07:40.768850",
+      "role": "user"
+    },
+    "c82fd935-cd94-4c0f-868d-c3c8c6a1c691": {
+      "user_id": "c82fd935-cd94-4c0f-868d-c3c8c6a1c691",
+      "email": "test_1792484608@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$HDCIgvyhmkFtEuGJRh8BR.lSKsXerpARG6zzz2.ijMtbe1vVTtAQ6",
+      "created_at": "2026-10-20T15:23:29.003714",
+      "role": "user"
+    },
+    "2dec99a8-17aa-4aaa-966e-cff3aa414c7a": {
+      "user_id": "2dec99a8-17aa-4aaa-966e-cff3aa414c7a",
+      "email": "test_1792488435@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$SEquACZ3qIdEwUb8eZ6Amuznl7zsFx8p8MoUmhWoaNImmRqsgYABe",
+      "created_at": "2026-10-20T16:27:15.900226",
+      "role": "user"
+    },
+    "c758ba74-fc87-405e-ab33-bd61dff74a39": {
+      "user_id": "c758ba74-fc87-405e-ab33-bd61dff74a39",
+      "email": "test_1792488479@beautyai.test",
+      "name": "Test User",
+      "gender": "",
+      "skin_type": "",
+      "avatar_url": "",
+      "password_hash": "$2b$12$5BTvrkYzOKoxOM.DZlTyUewu.un8vitfxoxV3zoEFAbG7DZTlJRcS",
+      "created_at": "2026-10-20T16:27:59.920958",
+      "role": "user"
+    }
+  },
+  "carts": {
+    "20bb756e-497b-474d-8c6c-908cac6671ea": [
+      {
+        "product_id": "P501297",
+        "quantity": 1
+      }
+    ],
+    "f8195477-97c2-432a-877b-a7ad48eb4ebd": [
+      {
+        "product_id": "P503574",
+        "quantity": 1
+      }
+    ],
+    "490575db-e7a8-4237-a1c2-669e41d5c34b": [
+      {
+        "product_id": "P503197",
+        "quantity": 1
+      }
+    ],
+    "4684ee49-57da-4d3d-a92d-7d1909a4c91c": [],
+    "5e6e4f33-490d-4baf-a5f6-ba3d32f2d08a": [],
+    "fcc50e49-00eb-43fb-80e2-c2714f3b4189": [],
+    "2c96e3e2-138c-4645-961a-57897e39017c": [],
+    "7a740ab7-7b26-43b7-aabb-28349e492f15": [],
+    "f37a7dbd-d473-4277-b36d-d08dafac2309": [],
+    "39ad76af-ef9e-41f7-8299-432e704de135": [],
+    "9f07059a-1f10-407e-a3d8-bce87a070e30": [],
+    "c16f0cb6-63ed-48b2-85fb-ecce00e5f361": [],
+    "e6437860-9a3e-4ed0-b529-3eba9681f609": [],
+    "cacdef9d-c5fe-442d-9b76-379ac249ee59": [],
+    "c82fd935-cd94-4c0f-868d-c3c8c6a1c691": [],
+    "2dec99a8-17aa-4aaa-966e-cff3aa414c7a": [],
+    "c758ba74-fc87-405e-ab33-bd61dff74a39": []
+  },
+  "wishlists": {
+    "f8195477-97c2-432a-877b-a7ad48eb4ebd": [
+      "P501297",
+      "P503574"
+    ]
+  },
+  "orders": {
+    "f8195477-97c2-432a-877b-a7ad48eb4ebd": [
+      {
+        "user_id": "f8195477-97c2-432a-877b-a7ad48eb4ebd",
+        "items": [
+          {
+            "product_id": "P501297",
+            "product_name": "01 \"Taunt\" Massage Candle",
+            "quantity": 1,
+            "price_usd": 55.0,
+            "subtotal": 55.0
+          }
+        ],
+        "total": 55.0,
+        "shipping_name": "Huynh Dang Truc Uyen",
+        "shipping_address": "abc,123",
+        "shipping_phone": "0326073135",
+        "payment_method": "cod",
+        "note": "",
+        "order_id": "76970D10",
+        "created_at": "2026-05-28T01:01:32.892574",
+        "status": "confirmed"
+      }
+    ],
+    "4684ee49-57da-4d3d-a92d-7d1909a4c91c": [
+      {
+        "user_id": "4684ee49-57da-4d3d-a92d-7d1909a4c91c",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "0EA82F1F",
+        "created_at": "2026-09-18T16:56:41.760263",
+        "status": "confirmed"
+      }
+    ],
+    "5e6e4f33-490d-4baf-a5f6-ba3d32f2d08a": [
+      {
+        "user_id": "5e6e4f33-490d-4baf-a5f6-ba3d32f2d08a",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "8BEDA2F4",
+        "created_at": "2026-09-18T16:57:45.641436",
+        "status": "confirmed"
+      }
+    ],
+    "fcc50e49-00eb-43fb-80e2-c2714f3b4189": [
+      {
+        "user_id": "fcc50e49-00eb-43fb-80e2-c2714f3b4189",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "6BAE5DB9",
+        "created_at": "2026-09-18T17:35:44.249261",
+        "status": "confirmed"
+      }
+    ],
+    "2c96e3e2-138c-4645-961a-57897e39017c": [
+      {
+        "user_id": "2c96e3e2-138c-4645-961a-57897e39017c",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "522EBB55",
+        "created_at": "2026-09-18T17:53:27.594444",
+        "status": "confirmed"
+      }
+    ],
+    "7a740ab7-7b26-43b7-aabb-28349e492f15": [
+      {
+        "user_id": "7a740ab7-7b26-43b7-aabb-28349e492f15",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "7A3C5290",
+        "created_at": "2026-09-28T13:09:18.435983",
+        "status": "confirmed"
+      }
+    ],
+    "f37a7dbd-d473-4277-b36d-d08dafac2309": [
+      {
+        "user_id": "f37a7dbd-d473-4277-b36d-d08dafac2309",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "A4850ECD",
+        "created_at": "2026-09-28T14:12:18.780024",
+        "status": "confirmed"
+      }
+    ],
+    "39ad76af-ef9e-41f7-8299-432e704de135": [
+      {
+        "user_id": "39ad76af-ef9e-41f7-8299-432e704de135",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "25B8391E",
+        "created_at": "2026-09-28T14:14:37.182217",
+        "status": "confirmed"
+      }
+    ],
+    "9f07059a-1f10-407e-a3d8-bce87a070e30": [
+      {
+        "user_id": "9f07059a-1f10-407e-a3d8-bce87a070e30",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "668B9FBB",
+        "created_at": "2026-09-28T14:17:16.681112",
+        "status": "confirmed"
+      }
+    ],
+    "c16f0cb6-63ed-48b2-85fb-ecce00e5f361": [
+      {
+        "user_id": "c16f0cb6-63ed-48b2-85fb-ecce00e5f361",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "97140C66",
+        "created_at": "2026-09-28T14:17:45.463201",
+        "status": "confirmed"
+      }
+    ],
+    "e6437860-9a3e-4ed0-b529-3eba9681f609": [
+      {
+        "user_id": "e6437860-9a3e-4ed0-b529-3eba9681f609",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "0009FA51",
+        "created_at": "2026-09-28T14:29:22.399684",
+        "status": "confirmed"
+      }
+    ],
+    "cacdef9d-c5fe-442d-9b76-379ac249ee59": [
+      {
+        "user_id": "cacdef9d-c5fe-442d-9b76-379ac249ee59",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "7A40FFFC",
+        "created_at": "2026-10-19T14:07:41.015997",
+        "status": "confirmed"
+      }
+    ],
+    "c82fd935-cd94-4c0f-868d-c3c8c6a1c691": [
+      {
+        "user_id": "c82fd935-cd94-4c0f-868d-c3c8c6a1c691",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "subtotal": 39.0
+          }
+        ],
+        "total": 39.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "6E6DC21C",
+        "created_at": "2026-10-20T15:23:29.237915",
+        "status": "confirmed"
+      }
+    ],
+    "2dec99a8-17aa-4aaa-966e-cff3aa414c7a": [
+      {
+        "user_id": "2dec99a8-17aa-4aaa-966e-cff3aa414c7a",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "price_vnd": 991000,
+            "subtotal": 39.0,
+            "subtotal_vnd": 991000
+          }
+        ],
+        "total": 39.0,
+        "total_usd": 39.0,
+        "total_vnd": 991000,
+        "currency": "VND",
+        "exchange_rate": 25400.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "E22F2360",
+        "created_at": "2026-10-20T16:27:16.141497",
+        "status": "confirmed"
+      }
+    ],
+    "c758ba74-fc87-405e-ab33-bd61dff74a39": [
+      {
+        "user_id": "c758ba74-fc87-405e-ab33-bd61dff74a39",
+        "items": [
+          {
+            "product_id": "P503197",
+            "product_name": "Juneberry & Collagen Hydrating Cold Cream Cleanser",
+            "quantity": 1,
+            "price_usd": 39.0,
+            "price_vnd": 991000,
+            "subtotal": 39.0,
+            "subtotal_vnd": 991000
+          }
+        ],
+        "total": 39.0,
+        "total_usd": 39.0,
+        "total_vnd": 991000,
+        "currency": "VND",
+        "exchange_rate": 25400.0,
+        "shipping_name": "Test User",
+        "shipping_address": "123 Test Street, Hanoi",
+        "shipping_phone": "0987654321",
+        "payment_method": "cod",
+        "note": "Unit test order",
+        "order_id": "0E08663F",
+        "created_at": "2026-10-20T16:28:00.154997",
+        "status": "confirmed"
+      }
+    ]
+  },
+  "reviews_extra": {
+    "P501297": [
+      {
+        "product_id": "P501297",
+        "author_id": "f8195477-97c2-432a-877b-a7ad48eb4ebd",
+        "author_name": "Huynh Dang Truc Uyen",
+        "rating": 5,
+        "review_title": "",
+        "review_text": "veri gud hehe",
+        "skin_type": "Da dầu",
+        "is_recommended": 1,
+        "submission_time": "2026-05-28T09:11:55.068657",
+        "is_user_submitted": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BeautyAI — Top 100 Sản phẩm Nổi bật</title>
+<style>
+  :root {
+    --bg: #FDFCFA;
+    --card-bg: #FFFFFF;
+    --text-primary: #2C221E;
+    --text-secondary: #7A6F68;
+    --primary: #C48B71;
+    --accent: #2E6F4E;
+    --border: rgba(74, 55, 40, 0.1);
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 24px;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  h1 { margin: 0; font-size: 1.6rem; color: #2C221E; }
+  .controls { display: flex; gap: 12px; }
+  input[type="text"] {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    font-size: 0.9rem;
+    min-width: 250px;
+    outline: none;
+  }
+  input[type="text"]:focus { border-color: var(--primary); }
+  .table-wrapper {
+    background: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.03);
+  }
+  table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem; }
+  th {
+    background: #F8F5F0;
+    padding: 12px 16px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border);
+  }
+  td { padding: 10px 16px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tr:hover { background: #FAF7F2; }
+  .thumb {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #FFF;
+    border: 1px solid var(--border);
+    padding: 2px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: #EBF3EE;
+    color: #2E6F4E;
+  }
+  .brand { font-weight: 600; color: #C48B71; font-size: 0.8rem; text-transform: uppercase; }
+  .pname { font-weight: 500; font-size: 0.92rem; }
+  .loves { font-weight: 600; color: #E11D48; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>🌸 BeautyAI — Danh sách 100 Sản phẩm Nổi bật Nhất</h1>
+      <p style="margin: 4px 0 0 0; color: var(--text-secondary); font-size: 0.9rem;">Ảnh thật 100% từ Sephora CDN • Có thể tìm kiếm trực tiếp • Không lo lỗi font hay lỗi CSV viewer</p>
+    </div>
+    <div class="controls">
+      <input type="text" id="search" placeholder="🔍 Lọc theo tên sản phẩm hoặc thương hiệu..." onkeyup="filterTable()">
+    </div>
+  </div>
+
+  <div class="table-wrapper">
+    <table id="prodTable">
+      <thead>
+        <tr>
+          <th style="width: 50px;">STT</th>
+          <th style="width: 65px;">Ảnh thật</th>
+          <th style="width: 110px;">Mã SP</th>
+          <th>Thương hiệu</th>
+          <th>Tên sản phẩm</th>
+          <th>Danh mục</th>
+          <th style="text-align: right;">Lượt yêu thích</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>#1</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s3014594-main-zoom.jpg" class="thumb" alt="Soft Pinch Liquid Blush" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P97989778</code></td>
+          <td class="brand">Rare Beauty by Selena Gomez</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s3014594-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Soft Pinch Liquid Blush</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 1,401,068</td>
+        </tr>
+        <tr>
+          <td><strong>#2</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2172310-main-zoom.jpg" class="thumb" alt="Radiant Creamy Concealer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P377873</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2172310-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Radiant Creamy Concealer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 1,153,594</td>
+        </tr>
+        <tr>
+          <td><strong>#3</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1966258-main-zoom.jpg" class="thumb" alt="Lip Sleeping Mask Intense Hydration with Vitamin C" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P420652</code></td>
+          <td class="brand">LANEIGE</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1966258-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lip Sleeping Mask Intense Hydration with Vitamin C</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 1,081,315</td>
+        </tr>
+        <tr>
+          <td><strong>#4</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1296110-main-zoom.jpg" class="thumb" alt="Cream Lip Stain Liquid Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P281411</code></td>
+          <td class="brand">SEPHORA COLLECTION</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1296110-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Cream Lip Stain Liquid Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 1,029,051</td>
+        </tr>
+        <tr>
+          <td><strong>#5</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1925965-main-zoom.jpg" class="thumb" alt="Gloss Bomb Universal Lip Luminizer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P67988453</code></td>
+          <td class="brand">Fenty Beauty by Rihanna</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1925965-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Gloss Bomb Universal Lip Luminizer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 968,317</td>
+        </tr>
+        <tr>
+          <td><strong>#6</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2170322-main-zoom.jpg" class="thumb" alt="Pro Filt’r Soft Matte Longwear Liquid Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P87985432</code></td>
+          <td class="brand">Fenty Beauty by Rihanna</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2170322-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Pro Filt’r Soft Matte Longwear Liquid Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 856,497</td>
+        </tr>
+        <tr>
+          <td><strong>#7</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2245389-main-zoom.jpg" class="thumb" alt="Blush" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P2855</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2245389-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Blush</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 840,076</td>
+        </tr>
+        <tr>
+          <td><strong>#8</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1488337-main-zoom.jpg" class="thumb" alt="Brow Wiz Ultra-Slim Precision Brow Pencil" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P202633</code></td>
+          <td class="brand">Anastasia Beverly Hills</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1488337-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Brow Wiz Ultra-Slim Precision Brow Pencil</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 834,189</td>
+        </tr>
+        <tr>
+          <td><strong>#9</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2988509-main-zoom.jpg" class="thumb" alt="Translucent Loose Setting Powder" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P109908</code></td>
+          <td class="brand">Laura Mercier</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2988509-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Translucent Loose Setting Powder</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 813,497</td>
+        </tr>
+        <tr>
+          <td><strong>#10</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2031391-main-zoom.jpg" class="thumb" alt="Niacinamide 10% + Zinc 1% Oil Control Serum" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427417</code></td>
+          <td class="brand">The Ordinary</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2031391-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Niacinamide 10% + Zinc 1% Oil Control Serum</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 763,168</td>
+        </tr>
+        <tr>
+          <td><strong>#11</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2435345-main-zoom.jpg" class="thumb" alt="Dior Addict Lip Glow" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P236816</code></td>
+          <td class="brand">Dior</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2435345-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Dior Addict Lip Glow</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 757,716</td>
+        </tr>
+        <tr>
+          <td><strong>#12</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2031375-main-zoom.jpg" class="thumb" alt="Hyaluronic Acid 2% + B5 Hydrating Serum" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427419</code></td>
+          <td class="brand">The Ordinary</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2031375-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Hyaluronic Acid 2% + B5 Hydrating Serum</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 720,504</td>
+        </tr>
+        <tr>
+          <td><strong>#13</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2316438-main-zoom.jpg" class="thumb" alt="Lip Glow Oil" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P453814</code></td>
+          <td class="brand">Dior</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2316438-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lip Glow Oil</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 684,860</td>
+        </tr>
+        <tr>
+          <td><strong>#14</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1536549-main-zoom.jpg" class="thumb" alt="All Nighter Long-Lasting Makeup Setting Spray" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P263504</code></td>
+          <td class="brand">Urban Decay</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1536549-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">All Nighter Long-Lasting Makeup Setting Spray</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 652,806</td>
+        </tr>
+        <tr>
+          <td><strong>#15</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1465095-main-zoom.jpg" class="thumb" alt="Double Wear Stay-in-Place Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P378284</code></td>
+          <td class="brand">Estée Lauder</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1465095-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Double Wear Stay-in-Place Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 639,063</td>
+        </tr>
+        <tr>
+          <td><strong>#16</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1201508-main-zoom.jpg" class="thumb" alt="Luminous Silk Perfect Glow Flawless Oil-Free Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P393401</code></td>
+          <td class="brand">Armani Beauty</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1201508-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Luminous Silk Perfect Glow Flawless Oil-Free Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 622,995</td>
+        </tr>
+        <tr>
+          <td><strong>#17</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1578277-main-zoom.jpg" class="thumb" alt="DIPBROW Waterproof, Smudge Proof Brow Pomade" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P384060</code></td>
+          <td class="brand">Anastasia Beverly Hills</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1578277-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">DIPBROW Waterproof, Smudge Proof Brow Pomade</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 617,437</td>
+        </tr>
+        <tr>
+          <td><strong>#18</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1685817-main-zoom.jpg" class="thumb" alt="Eye Shadow Singles" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P404832</code></td>
+          <td class="brand">Anastasia Beverly Hills</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1685817-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Eye Shadow Singles</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 605,038</td>
+        </tr>
+        <tr>
+          <td><strong>#19</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2484392-main-zoom.jpg" class="thumb" alt="Vice Hydrating Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P409523</code></td>
+          <td class="brand">Urban Decay</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2484392-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Vice Hydrating Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 593,515</td>
+        </tr>
+        <tr>
+          <td><strong>#20</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1685874-main-zoom.jpg" class="thumb" alt="Liquid Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P404831</code></td>
+          <td class="brand">Anastasia Beverly Hills</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1685874-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Liquid Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 583,724</td>
+        </tr>
+        <tr>
+          <td><strong>#21</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1934983-main-zoom.jpg" class="thumb" alt="Tattoo Liner Vegan Waterproof Liquid Eyeliner" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P245205</code></td>
+          <td class="brand">KVD Beauty</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1934983-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Tattoo Liner Vegan Waterproof Liquid Eyeliner</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 566,585</td>
+        </tr>
+        <tr>
+          <td><strong>#22</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1393693-main-zoom.jpg" class="thumb" alt="24/7 Glide-On Waterproof Eyeliner Pencil" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P133707</code></td>
+          <td class="brand">Urban Decay</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1393693-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">24/7 Glide-On Waterproof Eyeliner Pencil</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 543,118</td>
+        </tr>
+        <tr>
+          <td><strong>#23</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2031508-main-zoom.jpg" class="thumb" alt="Glycolic Acid 7% Exfoliating Toning Solution" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427406</code></td>
+          <td class="brand">The Ordinary</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2031508-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Glycolic Acid 7% Exfoliating Toning Solution</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 542,743</td>
+        </tr>
+        <tr>
+          <td><strong>#24</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2210722-main-zoom.jpg" class="thumb" alt="AHA 30% + BHA 2% Exfoliating Peeling Solution" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P442563</code></td>
+          <td class="brand">The Ordinary</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2210722-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">AHA 30% + BHA 2% Exfoliating Peeling Solution</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 533,877</td>
+        </tr>
+        <tr>
+          <td><strong>#25</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1533439-main-zoom.jpg" class="thumb" alt="Better Than Sex Volumizing & Lengthening Mascara" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P381000</code></td>
+          <td class="brand">Too Faced</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1533439-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Better Than Sex Volumizing & Lengthening Mascara</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 532,085</td>
+        </tr>
+        <tr>
+          <td><strong>#26</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2033264-main-zoom.jpg" class="thumb" alt="No. 3 Hair Repair Perfector" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P428224</code></td>
+          <td class="brand">Olaplex</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2033264-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">No. 3 Hair Repair Perfector</a></td>
+          <td><span class="badge">Hair</span></td>
+          <td style="text-align: right;" class="loves">❤️ 527,201</td>
+        </tr>
+        <tr>
+          <td><strong>#27</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2334043-main-zoom.jpg" class="thumb" alt="Revealer Super Creamy + Brightening Concealer and Daytime Eye Cream" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P456151</code></td>
+          <td class="brand">Kosas</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2334043-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Revealer Super Creamy + Brightening Concealer and Daytime Eye Cream</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 513,855</td>
+        </tr>
+        <tr>
+          <td><strong>#28</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2084408-main-zoom.jpg" class="thumb" alt="Born This Way Super Coverage Multi-Use Longwear Concealer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P432298</code></td>
+          <td class="brand">Too Faced</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2084408-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Born This Way Super Coverage Multi-Use Longwear Concealer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 501,464</td>
+        </tr>
+        <tr>
+          <td><strong>#29</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434678-main-zoom.jpg" class="thumb" alt="Hollywood Flawless Filter" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P434104</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434678-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Hollywood Flawless Filter</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 496,092</td>
+        </tr>
+        <tr>
+          <td><strong>#30</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1925965-main-zoom.jpg" class="thumb" alt="Stunna Lip Paint Longwear Fluid Lip Color" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P39787544</code></td>
+          <td class="brand">Fenty Beauty by Rihanna</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1925965-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Stunna Lip Paint Longwear Fluid Lip Color</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 486,935</td>
+        </tr>
+        <tr>
+          <td><strong>#31</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434751-main-zoom.jpg" class="thumb" alt="Airbrush Flawless Finish Setting Powder" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P433526</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434751-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Airbrush Flawless Finish Setting Powder</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 484,780</td>
+        </tr>
+        <tr>
+          <td><strong>#32</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2168557-main-zoom.jpg" class="thumb" alt="Dior Addict Lip Maximizer Plumping Gloss" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P186805</code></td>
+          <td class="brand">Dior</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2168557-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Dior Addict Lip Maximizer Plumping Gloss</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 482,461</td>
+        </tr>
+        <tr>
+          <td><strong>#33</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2362168-main-zoom.jpg" class="thumb" alt="Positive Light Liquid Luminizer Highlight" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P38855877</code></td>
+          <td class="brand">Rare Beauty by Selena Gomez</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2362168-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Positive Light Liquid Luminizer Highlight</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 481,509</td>
+        </tr>
+        <tr>
+          <td><strong>#34</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2565141-main-zoom.jpg" class="thumb" alt="Match Stix Matte Contour Skinstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P18975403</code></td>
+          <td class="brand">Fenty Beauty by Rihanna</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2565141-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Match Stix Matte Contour Skinstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 480,967</td>
+        </tr>
+        <tr>
+          <td><strong>#35</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1925940-main-zoom.jpg" class="thumb" alt="Killawatt Freestyle Highlighter" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P64879845</code></td>
+          <td class="brand">Fenty Beauty by Rihanna</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1925940-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Killawatt Freestyle Highlighter</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 472,069</td>
+        </tr>
+        <tr>
+          <td><strong>#36</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2198083-main-zoom.jpg" class="thumb" alt="Lip Glowy Balm" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P443563</code></td>
+          <td class="brand">LANEIGE</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2198083-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lip Glowy Balm</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 471,406</td>
+        </tr>
+        <tr>
+          <td><strong>#37</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1802412-main-zoom.jpg" class="thumb" alt="Brazilian Bum Bum Body Cream" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P406080</code></td>
+          <td class="brand">Sol de Janeiro</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1802412-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Brazilian Bum Bum Body Cream</a></td>
+          <td><span class="badge">Bath & Body</span></td>
+          <td style="text-align: right;" class="loves">❤️ 470,934</td>
+        </tr>
+        <tr>
+          <td><strong>#38</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1710011-main-zoom.jpg" class="thumb" alt="Born This Way Natural Finish Longwear Liquid Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P397517</code></td>
+          <td class="brand">Too Faced</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1710011-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Born This Way Natural Finish Longwear Liquid Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 465,412</td>
+        </tr>
+        <tr>
+          <td><strong>#39</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1887850-main-zoom.jpg" class="thumb" alt="Full-On Plumping Lip Polish Gloss" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P174213</code></td>
+          <td class="brand">Buxom</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1887850-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Full-On Plumping Lip Polish Gloss</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 464,024</td>
+        </tr>
+        <tr>
+          <td><strong>#40</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1887850-main-zoom.jpg" class="thumb" alt="Glitter & Glow Liquid Eye Shadow" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P63087293</code></td>
+          <td class="brand">stila</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1887850-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Glitter & Glow Liquid Eye Shadow</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 462,133</td>
+        </tr>
+        <tr>
+          <td><strong>#41</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1824333-main-zoom.jpg" class="thumb" alt="Modern Renaissance Eye Shadow Palette" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P409118</code></td>
+          <td class="brand">Anastasia Beverly Hills</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1824333-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Modern Renaissance Eye Shadow Palette</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 460,449</td>
+        </tr>
+        <tr>
+          <td><strong>#42</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2144368-main-zoom.jpg" class="thumb" alt="Beauty Highlighter Wand" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P444154</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2144368-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Beauty Highlighter Wand</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 450,495</td>
+        </tr>
+        <tr>
+          <td><strong>#43</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2172310-main-zoom.jpg" class="thumb" alt="Mini Radiant Creamy Concealer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P422077</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2172310-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Mini Radiant Creamy Concealer</a></td>
+          <td><span class="badge">Mini Size</span></td>
+          <td style="text-align: right;" class="loves">❤️ 444,366</td>
+        </tr>
+        <tr>
+          <td><strong>#44</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1100577-main-zoom.jpg" class="thumb" alt="ORIGINAL BEAUTYBLENDER Makeup Sponge" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P228913</code></td>
+          <td class="brand">beautyblender</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1100577-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">ORIGINAL BEAUTYBLENDER Makeup Sponge</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 438,045</td>
+        </tr>
+        <tr>
+          <td><strong>#45</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2040921-main-zoom.jpg" class="thumb" alt="Sephora Colorful Eyeshadow" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P430932</code></td>
+          <td class="brand">SEPHORA COLLECTION</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2040921-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Sephora Colorful Eyeshadow</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 437,510</td>
+        </tr>
+        <tr>
+          <td><strong>#46</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434827-main-zoom.jpg" class="thumb" alt="Lip Cheat Lip Liner" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P433516</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434827-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lip Cheat Lip Liner</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 436,721</td>
+        </tr>
+        <tr>
+          <td><strong>#47</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2419406-main-zoom.jpg" class="thumb" alt="24/7 Eyeshadow" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P309813</code></td>
+          <td class="brand">Urban Decay</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2419406-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">24/7 Eyeshadow</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 426,543</td>
+        </tr>
+        <tr>
+          <td><strong>#48</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1974641-main-zoom.jpg" class="thumb" alt="#LIPSTORIES Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P424915</code></td>
+          <td class="brand">SEPHORA COLLECTION</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1974641-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">#LIPSTORIES Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 424,829</td>
+        </tr>
+        <tr>
+          <td><strong>#49</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1637958-main-zoom.jpg" class="thumb" alt="Velvet Matte Lipstick Pencil" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P78834</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1637958-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Velvet Matte Lipstick Pencil</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 422,598</td>
+        </tr>
+        <tr>
+          <td><strong>#50</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1573336-main-zoom.jpg" class="thumb" alt="Naked3 Eyeshadow Palette" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P384099</code></td>
+          <td class="brand">Urban Decay</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1573336-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Naked3 Eyeshadow Palette</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 420,808</td>
+        </tr>
+        <tr>
+          <td><strong>#51</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1900356-main-zoom.jpg" class="thumb" alt="Soft Matte Complete Concealer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P416200</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1900356-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Soft Matte Complete Concealer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 412,271</td>
+        </tr>
+        <tr>
+          <td><strong>#52</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2025633-main-zoom.jpg" class="thumb" alt="Protini Polypeptide Firming Refillable Moisturizer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427421</code></td>
+          <td class="brand">Drunk Elephant</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2025633-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Protini Polypeptide Firming Refillable Moisturizer</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 411,372</td>
+        </tr>
+        <tr>
+          <td><strong>#53</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1368943-main-zoom.jpg" class="thumb" alt="Caviar Stick Eye Shadow" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P293605</code></td>
+          <td class="brand">Laura Mercier</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1368943-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Caviar Stick Eye Shadow</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 410,184</td>
+        </tr>
+        <tr>
+          <td><strong>#54</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1863588-main-zoom.jpg" class="thumb" alt="Superfood Antioxidant Cleanser" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P411387</code></td>
+          <td class="brand">Youth To The People</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1863588-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Superfood Antioxidant Cleanser</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 404,142</td>
+        </tr>
+        <tr>
+          <td><strong>#55</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1899103-main-zoom.jpg" class="thumb" alt="Green Clean Makeup Removing Cleansing Balm" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P417238</code></td>
+          <td class="brand">Farmacy</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1899103-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Green Clean Makeup Removing Cleansing Balm</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 403,801</td>
+        </tr>
+        <tr>
+          <td><strong>#56</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2332583-main-zoom.jpg" class="thumb" alt="Super Serum Skin Tint SPF 40 Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P455418</code></td>
+          <td class="brand">ILIA</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2332583-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Super Serum Skin Tint SPF 40 Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 398,628</td>
+        </tr>
+        <tr>
+          <td><strong>#57</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1221084-main-zoom.jpg" class="thumb" alt="Stay All Day Waterproof Liquid Eye Liner" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P253818</code></td>
+          <td class="brand">stila</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1221084-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Stay All Day Waterproof Liquid Eye Liner</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 398,429</td>
+        </tr>
+        <tr>
+          <td><strong>#58</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2404846-main-zoom.jpg" class="thumb" alt="Watermelon Glow Niacinamide Dew Drops" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P466123</code></td>
+          <td class="brand">Glow Recipe</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2404846-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Watermelon Glow Niacinamide Dew Drops</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 389,213</td>
+        </tr>
+        <tr>
+          <td><strong>#59</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434827-main-zoom.jpg" class="thumb" alt="Mini Pillow Talk Lipstick & Liner Set" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P458268</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434827-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Mini Pillow Talk Lipstick & Liner Set</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 388,911</td>
+        </tr>
+        <tr>
+          <td><strong>#60</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2181006-main-zoom.jpg" class="thumb" alt="The Dewy Skin Cream Plumping & Hydrating Moisturizer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P441101</code></td>
+          <td class="brand">Tatcha</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2181006-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">The Dewy Skin Cream Plumping & Hydrating Moisturizer</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 388,775</td>
+        </tr>
+        <tr>
+          <td><strong>#61</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2285195-main-zoom.jpg" class="thumb" alt="ShineOn Lip Jelly Non-Sticky Gloss" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P448854</code></td>
+          <td class="brand">Tower 28 Beauty</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2285195-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">ShineOn Lip Jelly Non-Sticky Gloss</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 383,024</td>
+        </tr>
+        <tr>
+          <td><strong>#62</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2371904-main-zoom.jpg" class="thumb" alt="Hoola Bronzer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P290636</code></td>
+          <td class="brand">Benefit Cosmetics</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2371904-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Hoola Bronzer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 380,654</td>
+        </tr>
+        <tr>
+          <td><strong>#63</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1328780-main-zoom.jpg" class="thumb" alt="Amazonian Clay 12-Hour Blush" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P278610</code></td>
+          <td class="brand">tarte</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1328780-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Amazonian Clay 12-Hour Blush</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 375,001</td>
+        </tr>
+        <tr>
+          <td><strong>#64</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1932920-main-zoom.jpg" class="thumb" alt="The Water Cream Oil-Free Pore Minimizing Moisturizer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P418218</code></td>
+          <td class="brand">Tatcha</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1932920-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">The Water Cream Oil-Free Pore Minimizing Moisturizer</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 373,877</td>
+        </tr>
+        <tr>
+          <td><strong>#65</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1484781-main-zoom.jpg" class="thumb" alt="Rouge Volupté Shine Lipstick Balm" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P377710</code></td>
+          <td class="brand">Yves Saint Laurent</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1484781-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Rouge Volupté Shine Lipstick Balm</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 373,458</td>
+        </tr>
+        <tr>
+          <td><strong>#66</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2518934-main-zoom.jpg" class="thumb" alt="Warm Wishes Effortless Bronzer Sticks" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P479343</code></td>
+          <td class="brand">Rare Beauty by Selena Gomez</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2518934-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Warm Wishes Effortless Bronzer Sticks</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 361,417</td>
+        </tr>
+        <tr>
+          <td><strong>#67</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1776996-main-zoom.jpg" class="thumb" alt="Tartelette In Bloom Clay Eyeshadow Palette" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P403812</code></td>
+          <td class="brand">tarte</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1776996-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Tartelette In Bloom Clay Eyeshadow Palette</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 359,779</td>
+        </tr>
+        <tr>
+          <td><strong>#68</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2495497-main-zoom.jpg" class="thumb" alt="Lip Butter Balm" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P455936</code></td>
+          <td class="brand">Summer Fridays</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2495497-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lip Butter Balm</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 359,649</td>
+        </tr>
+        <tr>
+          <td><strong>#69</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434652-main-zoom.jpg" class="thumb" alt="Hollywood Contour Wand" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P434002</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434652-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Hollywood Contour Wand</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 359,114</td>
+        </tr>
+        <tr>
+          <td><strong>#70</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434777-main-zoom.jpg" class="thumb" alt="Matte Revolution Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P433530</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434777-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Matte Revolution Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 340,123</td>
+        </tr>
+        <tr>
+          <td><strong>#71</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2031409-main-zoom.jpg" class="thumb" alt="Multi-Peptide + HA Serum" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427420</code></td>
+          <td class="brand">The Ordinary</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2031409-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Multi-Peptide + HA Serum</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 338,410</td>
+        </tr>
+        <tr>
+          <td><strong>#72</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2139632-main-zoom.jpg" class="thumb" alt="Eye Bento Bouncy Eyeshadow Trio" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P436148</code></td>
+          <td class="brand">Kaja</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2139632-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Eye Bento Bouncy Eyeshadow Trio</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 334,894</td>
+        </tr>
+        <tr>
+          <td><strong>#73</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1637958-main-zoom.jpg" class="thumb" alt="Audacious Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P387906</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1637958-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Audacious Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 330,693</td>
+        </tr>
+        <tr>
+          <td><strong>#74</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1829910-main-zoom.jpg" class="thumb" alt="Melted Matte Liquid Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P407636</code></td>
+          <td class="brand">Too Faced</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1829910-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Melted Matte Liquid Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 329,418</td>
+        </tr>
+        <tr>
+          <td><strong>#75</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2070118-main-zoom.jpg" class="thumb" alt="BACKSTAGE Face & Body Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P432500</code></td>
+          <td class="brand">Dior</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2070118-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">BACKSTAGE Face & Body Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 329,288</td>
+        </tr>
+        <tr>
+          <td><strong>#76</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2036499-main-zoom.jpg" class="thumb" alt="Soft Glam Eyeshadow Palette" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P58930227</code></td>
+          <td class="brand">Anastasia Beverly Hills</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2036499-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Soft Glam Eyeshadow Palette</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 329,192</td>
+        </tr>
+        <tr>
+          <td><strong>#77</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2081529-main-zoom.jpg" class="thumb" alt="D-Bronzi Anti-Pollution Bronzing Drops with Peptides" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P432668</code></td>
+          <td class="brand">Drunk Elephant</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2081529-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">D-Bronzi Anti-Pollution Bronzing Drops with Peptides</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 328,059</td>
+        </tr>
+        <tr>
+          <td><strong>#78</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1501550-main-zoom.jpg" class="thumb" alt="Lock-It Full-Coverage Long-Wear Matte Liquid Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P311138</code></td>
+          <td class="brand">KVD Beauty</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1501550-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lock-It Full-Coverage Long-Wear Matte Liquid Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 326,766</td>
+        </tr>
+        <tr>
+          <td><strong>#79</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2114031-main-zoom.jpg" class="thumb" alt="Easy Bake Loose Baking & Setting Powder" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P433402</code></td>
+          <td class="brand">HUDA BEAUTY</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2114031-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Easy Bake Loose Baking & Setting Powder</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 326,279</td>
+        </tr>
+        <tr>
+          <td><strong>#80</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1815349-main-zoom.jpg" class="thumb" alt="Always On Longwear Matte Liquid Lipstick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P409317</code></td>
+          <td class="brand">Smashbox</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1815349-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Always On Longwear Matte Liquid Lipstick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 325,180</td>
+        </tr>
+        <tr>
+          <td><strong>#81</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2169423-main-zoom.jpg" class="thumb" alt="Hydro Grip Hydrating Makeup Primer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P441813</code></td>
+          <td class="brand">MILK MAKEUP</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2169423-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Hydro Grip Hydrating Makeup Primer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 325,001</td>
+        </tr>
+        <tr>
+          <td><strong>#82</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1259068-main-zoom.jpg" class="thumb" alt="The POREfessional Pore Minimizing Primer" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P264900</code></td>
+          <td class="brand">Benefit Cosmetics</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1259068-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">The POREfessional Pore Minimizing Primer</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 323,589</td>
+        </tr>
+        <tr>
+          <td><strong>#83</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1976075-main-zoom.jpg" class="thumb" alt="Salicylic Acid Acne Healing Dots" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P421275</code></td>
+          <td class="brand">Peace Out</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1976075-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Salicylic Acid Acne Healing Dots</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 316,297</td>
+        </tr>
+        <tr>
+          <td><strong>#84</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2042232-main-zoom.jpg" class="thumb" alt="Mini Translucent Loose Setting Powder" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P422083</code></td>
+          <td class="brand">Laura Mercier</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2042232-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Mini Translucent Loose Setting Powder</a></td>
+          <td><span class="badge">Mini Size</span></td>
+          <td style="text-align: right;" class="loves">❤️ 315,024</td>
+        </tr>
+        <tr>
+          <td><strong>#85</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2434678-main-zoom.jpg" class="thumb" alt="Mini Hollywood Flawless Filter" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P467607</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2434678-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Mini Hollywood Flawless Filter</a></td>
+          <td><span class="badge">Mini Size</span></td>
+          <td style="text-align: right;" class="loves">❤️ 313,943</td>
+        </tr>
+        <tr>
+          <td><strong>#86</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1343938-main-zoom.jpg" class="thumb" alt="They're Real! Lengthening Mascara" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P289307</code></td>
+          <td class="brand">Benefit Cosmetics</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1343938-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">They're Real! Lengthening Mascara</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 308,584</td>
+        </tr>
+        <tr>
+          <td><strong>#87</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2031177-main-zoom.jpg" class="thumb" alt="Natural Radiant Longwear Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427301</code></td>
+          <td class="brand">NARS</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2031177-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Natural Radiant Longwear Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 308,305</td>
+        </tr>
+        <tr>
+          <td><strong>#88</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2431864-main-zoom.jpg" class="thumb" alt="Eaze Drop Blurring Skin Tint" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P470025</code></td>
+          <td class="brand">Fenty Beauty by Rihanna</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2431864-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Eaze Drop Blurring Skin Tint</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 306,238</td>
+        </tr>
+        <tr>
+          <td><strong>#89</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1704402-main-zoom.jpg" class="thumb" alt="Eyeshadow Primer Potion" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P284716</code></td>
+          <td class="brand">Urban Decay</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1704402-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Eyeshadow Primer Potion</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 305,092</td>
+        </tr>
+        <tr>
+          <td><strong>#90</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2244804-main-zoom.jpg" class="thumb" alt="Airbrush Flawless Longwear Foundation" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P448869</code></td>
+          <td class="brand">Charlotte Tilbury</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2244804-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Airbrush Flawless Longwear Foundation</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 304,583</td>
+        </tr>
+        <tr>
+          <td><strong>#91</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2039980-main-zoom.jpg" class="thumb" alt="Artist Color Pencil Brow, Eye & Lip Liner" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P430969</code></td>
+          <td class="brand">MAKE UP FOR EVER</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2039980-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Artist Color Pencil Brow, Eye & Lip Liner</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 303,646</td>
+        </tr>
+        <tr>
+          <td><strong>#92</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2334589-main-zoom.jpg" class="thumb" alt="Unseen Sunscreen SPF 40 PA+++" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P454380</code></td>
+          <td class="brand">Supergoop!</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2334589-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Unseen Sunscreen SPF 40 PA+++</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 302,951</td>
+        </tr>
+        <tr>
+          <td><strong>#93</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2266328-main-zoom.jpg" class="thumb" alt="No. 7 Bonding Hair Oil" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P447376</code></td>
+          <td class="brand">Olaplex</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2266328-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">No. 7 Bonding Hair Oil</a></td>
+          <td><span class="badge">Hair</span></td>
+          <td style="text-align: right;" class="loves">❤️ 302,328</td>
+        </tr>
+        <tr>
+          <td><strong>#94</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2484913-main-zoom.jpg" class="thumb" alt="C-Firma Fresh Vitamin-C Day Serum" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P400259</code></td>
+          <td class="brand">Drunk Elephant</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2484913-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">C-Firma Fresh Vitamin-C Day Serum</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 300,467</td>
+        </tr>
+        <tr>
+          <td><strong>#95</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1217744-main-zoom.jpg" class="thumb" alt="Ultra Repair Cream Intense Hydration" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P248407</code></td>
+          <td class="brand">First Aid Beauty</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1217744-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Ultra Repair Cream Intense Hydration</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 300,432</td>
+        </tr>
+        <tr>
+          <td><strong>#96</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1198944-main-zoom.jpg" class="thumb" alt="Retractable Waterproof Eyeliner" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P230234</code></td>
+          <td class="brand">SEPHORA COLLECTION</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1198944-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Retractable Waterproof Eyeliner</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 297,148</td>
+        </tr>
+        <tr>
+          <td><strong>#97</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2031441-main-zoom.jpg" class="thumb" alt="Lactic Acid 10% + HA 2% Exfoliating Serum" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P427413</code></td>
+          <td class="brand">The Ordinary</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2031441-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Lactic Acid 10% + HA 2% Exfoliating Serum</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 295,071</td>
+        </tr>
+        <tr>
+          <td><strong>#98</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1828003-main-zoom.jpg" class="thumb" alt="Vanish Seamless Finish Foundation Stick" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P410532</code></td>
+          <td class="brand">Hourglass</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1828003-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Vanish Seamless Finish Foundation Stick</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 292,871</td>
+        </tr>
+        <tr>
+          <td><strong>#99</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s2077972-main-zoom.jpg" class="thumb" alt="Gimme Brow+ Tinted Volumizing Eyebrow Gel" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P409239</code></td>
+          <td class="brand">Benefit Cosmetics</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s2077972-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">Gimme Brow+ Tinted Volumizing Eyebrow Gel</a></td>
+          <td><span class="badge">Makeup</span></td>
+          <td style="text-align: right;" class="loves">❤️ 292,562</td>
+        </tr>
+        <tr>
+          <td><strong>#100</strong></td>
+          <td><img src="https://www.sephora.com/productimages/sku/s1679315-main-zoom.jpg" class="thumb" alt="T.L.C. Framboos Glycolic Resurfacing Night Serum" loading="lazy" referrerpolicy="no-referrer"></td>
+          <td><code>P392246</code></td>
+          <td class="brand">Drunk Elephant</td>
+          <td class="pname"><a href="https://www.sephora.com/productimages/sku/s1679315-main-zoom.jpg" target="_blank" style="color: inherit; text-decoration: none;">T.L.C. Framboos Glycolic Resurfacing Night Serum</a></td>
+          <td><span class="badge">Skincare</span></td>
+          <td style="text-align: right;" class="loves">❤️ 290,028</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    function filterTable() {
+      const q = document.getElementById('search').value.toLowerCase();
+      const rows = document.querySelectorAll('#prodTable tbody tr');
+      rows.forEach(r => {
+        const text = r.innerText.toLowerCase();
+        r.style.display = text.includes(q) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

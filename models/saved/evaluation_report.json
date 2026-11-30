@@ -1,0 +1,31 @@
+{
+  "content_based": {
+    "model": "TF-IDF + Cosine Similarity",
+    "features": [
+      "brand_name",
+      "primary_category",
+      "secondary_category",
+      "highlights",
+      "ingredients"
+    ],
+    "n_products": 8494,
+    "vocab_size": 5000
+  },
+  "collaborative_filtering": {
+    "model": "Truncated SVD (Matrix Factorization)",
+    "n_components": 50,
+    "train_reviews": 875349,
+    "test_reviews": 218838,
+    "metrics": {
+      "rmse": 3.3026,
+      "mae": 3.095,
+      "n_predictions": 6929
+    },
+    "n_users": 440073,
+    "n_items": 2342
+  },
+  "hybrid": {
+    "cb_weight": 0.5,
+    "cf_weight": 0.5
+  }
+}
